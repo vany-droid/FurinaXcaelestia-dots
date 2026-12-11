@@ -94,7 +94,13 @@ fi
 printf "%s\n" "[zram0]" "zram-size = ram" "compression-algorithm = zstd" | sudo tee /etc/systemd/zram-generator.conf > /dev/null
 printf "%s\n" "vm.swappiness = 150" "vm.page-cluster = 0" | sudo tee /etc/sysctl.d/99-zram-opt.conf > /dev/null
 sudo sysctl --system > /dev/null
-sudo systemctl enable --now bluetooth earlyoom paccache.timer
+sudo mkdir -p /etc/systemd/system/paccache.timer.d /etc/systemd/system/paccache.service.d
+  printf "%s
+" "[Timer]" "OnCalendar=" "OnUnitActiveSec=3d" "Persistent=true" | sudo tee /etc/systemd/system/paccache.timer.d/override.conf > /dev/null
+  printf "%s
+" "[Service]" "ExecStart=" "ExecStart=/usr/bin/paccache -rk1" "ExecStart=/usr/bin/paccache -ruk0" | sudo tee /etc/systemd/system/paccache.service.d/override.conf > /dev/null
+  sudo systemctl daemon-reload
+  sudo systemctl enable --now bluetooth earlyoom paccache.timer
 fi
 
 rm -rf "$TMP_DIR"
