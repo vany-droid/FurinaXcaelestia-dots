@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=TG WS Proxy
+Comment=Telegram WebSocket Proxy (Rust)
+Exec="__USER_HOME__/Downloads/Telegram Desktop/tg-ws-proxy"
+Icon=telegram
+Terminal=false
+Categories=Network;

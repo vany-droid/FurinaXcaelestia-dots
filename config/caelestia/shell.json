@@ -1,0 +1,175 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": false
+        }
+    },
+    "background": {
+        "enabled": false
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": true,
+            "inverted": false
+        },
+        "clock": {
+            "background": true,
+            "showDate": true,
+            "showSeconds": false
+        },
+        "dragThreshold": 20,
+        "persistent": true,
+        "scrollActions": {
+            "volume": true,
+            "workspaces": true
+        },
+        "showOnHover": true,
+        "statusIcons": [
+            {
+                "enabled": false,
+                "id": "lockStatus"
+            },
+            {
+                "enabled": false,
+                "id": "audio"
+            },
+            {
+                "enabled": false,
+                "id": "microphone"
+            },
+            {
+                "enabled": true,
+                "id": "kbLayout"
+            },
+            {
+                "enabled": true,
+                "id": "network"
+            },
+            {
+                "enabled": true,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": true,
+                "id": "battery"
+            }
+        ],
+        "tray": {
+            "background": true,
+            "compact": true,
+            "recolour": true
+        },
+        "workspaces": {
+            "maxWindowIcons": 5,
+            "shown": 5
+        }
+    },
+    "dashboard": {
+        "dragThreshold": 20,
+        "showClockSeconds": false,
+        "showWeather": true
+    },
+    "general": {
+        "apps": {
+            "terminal": [
+                "kitty"
+            ]
+        }
+    },
+    "launcher": {
+        "favouriteApps": [
+            "Prism Launcher",
+            "prismlauncher",
+            "org.telegram.desktop"
+        ],
+        "hiddenApps": [
+            "xfce4-about",
+            "nm-connection-editor",
+            "Alacritty",
+            "btop",
+            "thunar-bulk-rename",
+            "equibop",
+            "footclient",
+            "foot",
+            "foot-server",
+            "htop",
+            "org.freedesktop.IBus.Setup",
+            "kitty",
+            "micro",
+            "com.saivert.pwvucontrol",
+            "qv4l2",
+            "qvidcap",
+            "rofi",
+            "rofi-theme-selector",
+            "thunar-settings",
+            "xgps",
+            "xgpsspeed",
+            "org.pwmt.zathura",
+            "org.gnome.Nautilus",
+            "jconsole-java21-openjdk",
+            "jshell-java21-openjdk",
+            "jconsole-java25-openjdk",
+            "jshell-java25-openjdk",
+            "mpv",
+            "lstopo",
+            "cmake-gui",
+            "thunar-volman-settings"
+        ],
+        "useFuzzy": {
+            "apps": false
+        }
+    },
+    "notifs": {
+        "defaultExpireTimeout": 1200,
+        "expire": true,
+        "fullscreenExpireTimeout": 1200
+    },
+    "osd": {
+        "hideDelay": 1200
+    },
+    "services": {
+        "clockFormat": "TwelveHour",
+        "weatherLocation": "Novosibirsk",
+        "weatherUnits": "Celsius"
+    },
+    "sidebar": {
+        "dragThreshold": 80,
+        "enabled": true
+    },
+    "utilities": {
+        "quickToggles": [
+            {
+                "enabled": true,
+                "id": "wifi"
+            },
+            {
+                "enabled": true,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": true,
+                "id": "mic"
+            },
+            {
+                "enabled": true,
+                "id": "settings"
+            },
+            {
+                "enabled": true,
+                "id": "gameMode"
+            },
+            {
+                "enabled": true,
+                "id": "wallpaperPlaying"
+            },
+            {
+                "enabled": true,
+                "id": "dnd"
+            },
+            {
+                "enabled": false,
+                "id": "vpn"
+            }
+        ]
+    }
+}

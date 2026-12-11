@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Yandex Music (Rust)
+Comment=Lightweight Yandex Music client in Rust
+Exec=__USER_HOME__/.local/bin/yamusic-rs
+Icon=yandex-music
+Terminal=false
+Categories=AudioVideo;Audio;Player;

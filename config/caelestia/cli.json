@@ -1,0 +1,5 @@
+{
+    "theme": {
+        "postHook": "[ \"$SCHEME_MODE\" = light ] && dconf write /org/gnome/desktop/interface/gtk-theme \"'adw-gtk3'\" || dconf write /org/gnome/desktop/interface/gtk-theme \"'adw-gtk3-dark'\""
+    }
+}

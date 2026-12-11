@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Prism Launcher
+Comment=Custom launcher for Minecraft
+Exec=__USER_HOME__/.local/bin/prismlauncher
+Icon=/usr/share/icons/candy-icons/apps/scalable/prism-launcher.svg
+Terminal=false
+Categories=Game;
