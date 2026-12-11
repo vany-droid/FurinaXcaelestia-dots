@@ -32,7 +32,7 @@
 
 | Комбинация | Действие |
 | :--- | :--- |
-| `Super + Enter` | Открыть терминал (`Kitty`) |
+| `Super + T` | Открыть терминал (`Kitty`) |
 | `Super + E` | Файловый менеджер (`PCManFM-Qt` + Candy Icons) |
 | `Super + Y` | Яндекс Музыка (`yamusic-rs`) |
 | `PrtScr` | Скриншот области экрана (`Caelestia`) |
