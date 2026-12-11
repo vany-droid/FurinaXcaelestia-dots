@@ -81,6 +81,8 @@ if [[ "$CHOICES" == *"Vesktop Tokyo Night Theme"* ]]; then
 gum style --foreground 117 "→ Применение темы Tokyo Night для Vesktop..."
 mkdir -p "$TARGET_HOME/.config/vesktop/settings" "$TARGET_HOME/.config/vesktop/themes"
 cp "$TMP_DIR/extras/vesktop/quickCss.css" "$TARGET_HOME/.config/vesktop/settings/quickCss.css" 2>/dev/null || true
+  cp "$TMP_DIR/extras/vesktop/vesktop-flags.conf" "$TARGET_HOME/.config/vesktop-flags.conf" 2>/dev/null || true
+  cp "$TMP_DIR/extras/vesktop/vesktop-flags.conf" "$TARGET_HOME/.config/electron-flags.conf" 2>/dev/null || true
 cp -r "$TMP_DIR/extras/vesktop/themes/"* "$TARGET_HOME/.config/vesktop/themes/" 2>/dev/null || true
 fi
 
@@ -101,6 +103,10 @@ sudo mkdir -p /etc/systemd/system/paccache.timer.d /etc/systemd/system/paccache.
 " "[Service]" "ExecStart=" "ExecStart=/usr/bin/paccache -rk1" "ExecStart=/usr/bin/paccache -ruk0" | sudo tee /etc/systemd/system/paccache.service.d/override.conf > /dev/null
   sudo systemctl daemon-reload
   sudo systemctl enable --now bluetooth earlyoom paccache.timer
+  FF_DIR=$(find "$TARGET_HOME/.config/mozilla/firefox" -maxdepth 1 -name "*.default-release" 2>/dev/null | head -n 1)
+  if [ -n "$FF_DIR" ] && [ -f "$TMP_DIR/extras/firefox/user.js" ]; then
+    cp "$TMP_DIR/extras/firefox/user.js" "$FF_DIR/user.js"
+  fi
 fi
 
 rm -rf "$TMP_DIR"

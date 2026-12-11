@@ -3,6 +3,6 @@ Type=Application
 Name=Yandex Music (Rust)
 Comment=Lightweight Yandex Music client in Rust
 Exec=__USER_HOME__/.local/bin/yamusic-rs
-Icon=yandex-music
+Icon=/usr/share/icons/candy-icons/apps/scalable/multimedia-audio-player.svg
 Terminal=false
 Categories=AudioVideo;Audio;Player;
