@@ -71,6 +71,12 @@ QtObject {
         }
     }
 
+    readonly property Timer cleanupTimer: Timer {
+        running: true
+        interval: 900000
+        onTriggered: notif.close()
+    }
+
     readonly property LazyLoader dummyImageLoader: LazyLoader {
         active: false
 
@@ -123,7 +129,7 @@ QtObject {
 
     readonly property Connections conn: Connections {
         function onClosed(): void {
-            notif.close();
+            notif.popup = false;
         }
 
         function onSummaryChanged(): void {
