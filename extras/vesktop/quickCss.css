@@ -1,0 +1,27 @@
+.theme-dark,
+.theme-light,
+:root {
+  --bg-base-primary: #1a1b26 !important;
+  --bg-base-secondary: #16161e !important;
+  --bg-base-tertiary: #11121a !important;
+  --background-base-low: #16161e !important;
+  --background-base-lower: #13131a !important;
+  --background-base-lowest: #11121a !important;
+  --background-surface-high: #1f2335 !important;
+  --background-surface-higher: #24283b !important;
+  --background-surface-highest: #292e42 !important;
+  --background-primary: #1a1b26 !important;
+  --background-secondary: #16161e !important;
+  --background-secondary-alt: #13131a !important;
+  --background-tertiary: #11121a !important;
+  --background-floating: #16161e !important;
+  --channeltextarea-background: #1f2335 !important;
+  --text-default: #c0caf5 !important;
+  --text-normal: #c0caf5 !important;
+  --text-muted: #7982a9 !important;
+  --text-link: #7dcfff !important;
+  --interactive-normal: #a9b1d6 !important;
+  --interactive-hover: #c0caf5 !important;
+  --interactive-active: #7aa2f7 !important;
+  --brand-500: #7aa2f7 !important;
+}

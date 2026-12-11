@@ -1,4 +1,3 @@
-#!/bin/sh
-sleep 4
-pkill -x mpvpaper 2>/dev/null
-mpvpaper -f -p -a full -o "no-audio loop vf=fps=24 hwdec=vaapi framedrop=yes profile=fast" eDP-1 __USER_HOME__/Downloads/furina-under-dark-skies.1920x1080.mp4
+#!/usr/bin/env bash
+pkill -x mpvpaper 2>/dev/null || true
+mpvpaper -o "no-audio --loop-playlist --hwdec=vaapi" '*' "__USER_HOME__/Pictures/Wallpapers/furina.mp4" &
