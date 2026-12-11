@@ -30,13 +30,13 @@ find "$TMP_DIR" -type f -exec sed -i "s|__USER_HOME__|$TARGET_HOME|g" {} +
 if [[ "$CHOICES" == *"Core Packages & Configs"* ]]; then
 gum style --foreground 117 "→ Установка основных пакетов (pacman)..."
 sudo pacman -S --needed --noconfirm \
-    kitty fish starship fastfetch btop pcmanfm-qt lxqt-archiver \
+    firefox kitty fish starship fastfetch btop pcmanfm-qt lxqt-archiver \
     qt6ct qt6-svg qt6-virtualkeyboard qt6-multimedia-ffmpeg \
     mpvpaper grim slurp wl-clipboard imv bluez bluez-utils libva-utils
 
 if command -v yay &> /dev/null; then
 gum style --foreground 117 "→ Установка AUR-пакетов (yay)..."
-yay -S --needed --noconfirm quickshell-git caelestia-shell candy-icons-git
+yay -S --needed --noconfirm quickshell-git caelestia-shell candy-icons-git yamusic-rs-bin
 fi
 
 gum style --foreground 117 "→ Копирование конфигураций в ~/.config..."
