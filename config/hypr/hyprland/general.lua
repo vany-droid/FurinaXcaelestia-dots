@@ -32,4 +32,3 @@ hl.config({
         explicit_column_widths   = "0.35, 0.5, 0.65, 1.0",
     },
 })
-hl.config({ xwayland = { enabled = false } })
